@@ -41,7 +41,7 @@ Achten Sie darauf, die Dokumente im UTF-8-Format abzulegen. Nur so ist eine plat
 
 Verwenden Sie auf jeden Fall ein Werkzeug, um die Literatur zu verwalten. BibTex-Dateien von Hand zu bearbeiten ist extrem fehleranfällig.
 
-Weitere Informationen zu Abhängigkeiten des Templates und den aufgezeigten Werkzeugen (z.B. Pakete unter Linux) finden Sie in der Datei [INSTALL.md](https://github.com/informatik-mannheim/term-paper-template/blob/master/INSTALL.md).
+Weitere Informationen zu Abhängigkeiten des Templates und den aufgezeigten Werkzeugen (z.B. Pakete unter Linux) finden Sie in der Datei [INSTALL.md](https://github.com/informatik-mannheim/term-paper-template/blob/main/INSTALL.md).
 
 ## Aufbau der Vorlage im Verzeichnis `tex`
 
@@ -69,7 +69,7 @@ Die Ergebnisse finden sich im Ordner `result`. Zum einfacheren Verständnis ist 
 
 ## LaTeX-Projekt unter Overleaf einrichten
 
- * Laden Sie die ZIP-Version des Projektes [hier](https://github.com/informatik-mannheim/term-paper-template/raw/master/term-paper-overleaf.zip) herunter.
+ * Laden Sie die ZIP-Version des Projektes [hier](https://github.com/informatik-mannheim/term-paper-template/raw/main/term-paper-overleaf.zip) herunter.
  * Melden Sie sich bei [Overleaf](https://www.overleaf.com) an und loggen Sie sich ein.
  * Gehen Sie auf "New Project" und wählen Sie "Upload Project"
  * Laden Sie die ZIP-Datei hoch.
