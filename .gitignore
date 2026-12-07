@@ -6,4 +6,8 @@ temp/*
 *.out
 *.bak
 *.sav
+*.bcf
+*.run.xml
+*.synctex.gz
+*.toc
 
